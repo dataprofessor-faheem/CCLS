@@ -1,0 +1,2 @@
+# Original NPASS reconstruction input (private only)
+This preserved source archive is required by the reconstruction script. It contains NPASS structure/general-information/target exports and extracted activity records, not the original full activity file. Do not distribute the archive or grant external access before checking NPASS terms and source-data permissions. Reassemble in the repository root by running `python verify_and_extract.py --reassemble-npass`. SHA-256 of intact original: 3184781a9d7ca35f3ab8edcef17e9ef99624d54b209c722109081397eb117ca3
